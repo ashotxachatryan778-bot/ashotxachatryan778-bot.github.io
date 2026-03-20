@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashot Khachatryan | Junior Developer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: #1e293b;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #38bdf8;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.2rem;
+            color: #94a3b8;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #38bdf8;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            background: #334155;
+            margin: 8px 0;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e293b;
+            color: #94a3b8;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 8px;
+            background: #38bdf8;
+            color: #0f172a;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #0ea5e9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Ashot Khachatryan</h1>
+        <p>21 years old | Junior Developer</p>
+    </header>
+
+    <section>
+        <div class="card">
+            <h2>About Me</h2>
+            <p>Hello! My name is Ashot Khachatryan. I am a 21-year-old junior developer passionate about web development
+                and creating clean, modern websites.</p>
+        </div>
+
+        <div class="card">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Contact</h2>
+            <p>Click the button to show a message:</p>
+            <button onclick="showMessage()">Say Hello</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Ashot Khachatryan</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Hello! Thanks for visiting my website.");
+        }
+    </script>
+
+</body>
+
+</html>
